@@ -1,0 +1,141 @@
+{
+  "date": "2026-11-29",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-11-29T10:48:58.193535+08:00",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-29T04:45:00+08:00",
+      "title": {
+        "en": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "zh": "Anthropic否认Claude被“训练来破坏工作”"
+      },
+      "summary": {
+        "en": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "zh": "Anthropic 一直在努力应对有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge AI",
+      "published": "2026-11-29T02:54:58+08:00",
+      "title": {
+        "en": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "zh": "三星正在测试一项功能，该功能可以改变您已拍摄照片的角度"
+      },
+      "summary": {
+        "en": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is p…",
+        "zh": "Android Authority在One UI 9.5的测试版中发现了代码，其中提到一项名为“Recompose”（重构）的功能，该功能可能允许您在拍摄照片后更改照片的角度。该代码是……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-29T01:46:47+08:00",
+      "title": {
+        "en": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "zh": "OpenAI 的新反诉指控苹果“非法向供应商施压”"
+      },
+      "summary": {
+        "en": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+        "zh": "在苹果今年夏天起诉OpenAI之后，OpenAI也以牙还牙，提起反诉。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+      "source": "MarkTechPost",
+      "published": "2026-11-28T17:45:33+08:00",
+      "title": {
+        "en": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+        "zh": "蚂蚁集团发布LingSante-3.1-flash：一款具有5600亿总参数和每token 250亿激活的开放权重MoE模型"
+      },
+      "summary": {
+        "en": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first amon…",
+        "zh": "蚂蚁集团的Afu团队开源了LingSante-3.1-flash，这是一个5600亿参数的MoE医疗人工智能模型，具有250亿个激活参数、100万个token的上下文以及MIT许可证。它在……中排名第一。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "source": "The Verge AI",
+      "published": "2026-11-27T22:00:00+08:00",
+      "title": {
+        "en": "Android’s DIY widgets are a bit of vibe-coding fun",
+        "zh": "Android的DIY小部件带来了一点编程的乐趣"
+      },
+      "summary": {
+        "en": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for t…",
+        "zh": "除了处理我的日程安排外，我希望人工智能还能做一件事：告诉我是否即将错过公交车。我需要的是一个小工具。它需要告诉我……的实时到站时间。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
+      "source": "MarkTechPost",
+      "published": "2026-11-27T11:43:35+08:00",
+      "title": {
+        "en": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
+        "zh": "nexos.ai AI采用平台将200多个模型整合到一个AI网关中，并内置预算限制和治理功能"
+      },
+      "summary": {
+        "en": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos.ai AI Adoption Platform puts 200+ models behind one…",
+        "zh": "nexos.ai AI 采用平台将 200 多个模型整合到一个 AI 网关中，并内置预算限制和治理功能。文章《nexos.ai AI 采用平台将 200 多个模型整合到一个……》"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
+      "source": "Ars Technica AI",
+      "published": "2026-11-26T01:12:57+08:00",
+      "title": {
+        "en": "Etsy clarifies AI terms after seller backlash",
+        "zh": "Etsy 在卖家强烈不满后澄清了 AI 条款"
+      },
+      "summary": {
+        "en": "One veteran illustrator dismisses revisions as \"sugar coating.\"",
+        "zh": "一位资深插画师将修改称为“虚饰”。"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "source": "MIT Technology Review",
+      "published": "2026-11-25T18:00:00+08:00",
+      "title": {
+        "en": "AI is straining America’s open records systems",
+        "zh": "人工智能正在给美国的公开记录系统带来压力"
+      },
+      "summary": {
+        "en": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor an…",
+        "zh": "在佛蒙特州人口仅为660人的潘顿镇，镇书记官凯尔·罗伊（Kyle Rowe）一人身兼数职。他编制预算、向供应商付款、处理房产税争议，并担任镇的区划主管……"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "published": "2026-11-24T21:07:53+08:00",
+      "title": {
+        "en": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+        "zh": "从谱图到结构：使用质谱技术为 Google Antigravity 鉴定分子"
+      },
+      "summary": {
+        "en": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+        "zh": "Mass Spec Skills 借助 Google Antigravity，使科学家能够解读串联质谱。"
+      }
+    },
+    {
+      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "source": "OpenAI",
+      "published": "2026-11-24T21:00:00+08:00",
+      "title": {
+        "en": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+        "zh": "GPT-6模型展现出内在的蛋白质设计能力"
+      },
+      "summary": {
+        "en": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+        "zh": "GPT-6 模型使用推理和代码来设计蛋白质结构和序列。实验室测试发现了跨五个靶点的结合证据。"
+      }
+    }
+  ]
+}
