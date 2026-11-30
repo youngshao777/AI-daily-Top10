@@ -1,0 +1,141 @@
+{
+  "date": "2026-11-30",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-11-30T11:07:52.343410+08:00",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T05:54:57+08:00",
+      "title": {
+        "en": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+        "zh": "从智能隐形眼镜到智能绷带，科技正日益贴近人体"
+      },
+      "summary": {
+        "en": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+        "zh": "两家初创公司正在探索可穿戴技术的下一个前沿领域，将电子器件直接植入人眼和皮肤。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge AI",
+      "published": "2026-11-30T05:43:48+08:00",
+      "title": {
+        "en": "Jensen Huang scheduled to testify before Congress this week",
+        "zh": "黄仁勋计划本周在国会作证"
+      },
+      "summary": {
+        "en": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of sele…",
+        "zh": "英伟达这位时任时不任的首席执行官定于本周在国会两院作证。英伟达首席法务官蒂姆·泰特（Tim Teter）也将接受选定议员的质询……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T05:29:31+08:00",
+      "title": {
+        "en": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "zh": "无论您如何使用人工智能，都不要用它来偷偷录下您的约会"
+      },
+      "summary": {
+        "en": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+        "zh": "一位对冲基金经理过于沉迷于优化自己的浪漫追求，以至于他偷偷录下了自己的约会。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+      "source": "MarkTechPost",
+      "published": "2026-11-29T13:22:39+08:00",
+      "title": {
+        "en": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+        "zh": "LlamaIndex 发布 OCRia-nano-1：面向 CPU 的 810 万参数 OCR 模型"
+      },
+      "summary": {
+        "en": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on P…",
+        "zh": "LlamaIndex发布了OCXia-nano-1，这是一款具有810万个参数的开放权重OCR模型，可在CPU上的LiteParse中运行。它可以读取文本、重建表格并恢复布局，在 P……上的得分为 59.2。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge AI",
+      "published": "2026-11-29T02:54:58+08:00",
+      "title": {
+        "en": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "zh": "三星正在测试一项功能，该功能可以改变您已经拍摄的照片的角度"
+      },
+      "summary": {
+        "en": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is p…",
+        "zh": "Android Authority在One UI 9.5的测试版中发现了代码，其中提到一项名为“Recompose”（重构）的功能，该功能可能允许您在拍摄照片后更改照片的角度。该代码是p……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+      "source": "MarkTechPost",
+      "published": "2026-11-28T17:45:33+08:00",
+      "title": {
+        "en": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+        "zh": "蚂蚁集团发布LingSante-3.1-flash：一款具有5600亿总参数和每token 250亿激活的开放权重MoE模型"
+      },
+      "summary": {
+        "en": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first amon…",
+        "zh": "蚂蚁集团的 Afu 团队开源了 LingSante-3.1-flash，这是一款具有 5600 亿个参数的 MoE 医疗 AI 模型，拥有 250 亿个激活参数、100 万个 token 的上下文以及 MIT 许可证。它在……中排名第一。"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
+      "source": "Ars Technica AI",
+      "published": "2026-11-26T01:12:57+08:00",
+      "title": {
+        "en": "Etsy clarifies AI terms after seller backlash",
+        "zh": "Etsy 在卖家强烈不满后澄清了 AI 条款"
+      },
+      "summary": {
+        "en": "One veteran illustrator dismisses revisions as \"sugar coating.\"",
+        "zh": "一位资深插画师将修改称为“虚与委蛇”。"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "source": "MIT Technology Review",
+      "published": "2026-11-25T18:00:00+08:00",
+      "title": {
+        "en": "AI is straining America’s open records systems",
+        "zh": "人工智能正在给美国的公开记录系统带来压力"
+      },
+      "summary": {
+        "en": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor an…",
+        "zh": "在佛蒙特州人口仅为660人的潘顿镇，镇书记官凯尔·罗伊（Kyle Rowe）一人身兼数职。他编制预算、向供应商付款、处理房产税争议，并担任小镇的区划主管……"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "published": "2026-11-24T21:07:53+08:00",
+      "title": {
+        "en": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+        "zh": "从谱图到结构：使用质谱技术为 Google Antigravity 鉴定分子"
+      },
+      "summary": {
+        "en": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+        "zh": "Mass Spec Skills 借助 Google Antigravity，使科学家能够解读串联质谱。"
+      }
+    },
+    {
+      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "source": "OpenAI",
+      "published": "2026-11-24T21:00:00+08:00",
+      "title": {
+        "en": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+        "zh": "GPT-6模型展现出内在的蛋白质设计能力"
+      },
+      "summary": {
+        "en": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+        "zh": "GPT-6 模型使用推理和代码来设计蛋白质结构和序列。实验室测试发现了跨五个靶点的结合证据。"
+      }
+    }
+  ]
+}
