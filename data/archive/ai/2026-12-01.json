@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-01",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-01T18:23:11.497647+08:00",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T16:30:00+08:00",
+      "title": {
+        "en": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+        "zh": "在风险投资机构对Soket的AI模型雄心壮志望而却步后，印度领投了其2700万美元的融资轮"
+      },
+      "summary": {
+        "en": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+        "zh": "Soket AI目前正在洽谈融资超过2亿美元，其目标是在2027年开发一个万亿参数的人工智能模型。"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T16:00:00+08:00",
+      "title": {
+        "en": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "zh": "人工智能整合初创公司Aries Global从General Catalyst获得5亿美元非摊薄融资"
+      },
+      "summary": {
+        "en": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+        "zh": "Aries收购成熟的软件公司并用人工智能对其进行改造，计划利用新获得的资金来寻求规模更大的交易。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
+      "source": "MarkTechPost",
+      "published": "2026-12-01T15:23:55+08:00",
+      "title": {
+        "en": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+        "zh": "DoorDash AI 团队利用 MCP 搜索网关将 LLM 搜索成本降低 98%"
+      },
+      "summary": {
+        "en": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search co…",
+        "zh": "DoorDash 解耦搜索“接地”将网络搜索从模型 API 中移出，置于共享的 MCP 网关之后。在生产环境中，它达到了原生搜索的准确性，同时降低了搜索成本……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
+      "source": "MarkTechPost",
+      "published": "2026-12-01T14:15:49+08:00",
+      "title": {
+        "en": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+        "zh": "认识 Claude-BugHunter：适用于 Claude Code 的开源漏洞奖励技能包"
+      },
+      "summary": {
+        "en": "Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcing engine and a 7-Question val…",
+        "zh": "Claude-BugHunter 是一款开源技能包，为 Claude Code 提供 85 项漏洞奖励和外部红队技能、16 个斜杠命令、一个范围执行引擎和一个 7 个问题的……"
+      }
+    },
+    {
+      "link": "https://arxiv.org/abs/2611.35062",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-01T13:00:00+08:00",
+      "title": {
+        "en": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+        "zh": "迈向社会世界模型：涌现的故事和可玩电影世界"
+      },
+      "summary": {
+        "en": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experie…",
+        "zh": "arXiv:2611.35062v1 公告类型：新文章摘要：我们设想的社会世界模型能够维持持续发展、不断演变的虚拟社会，在这些社会中，自主角色会积累经验……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "source": "The Verge AI",
+      "published": "2026-12-01T07:06:28+08:00",
+      "title": {
+        "en": "Anthropic says its AI hasn’t broken current encryption standards",
+        "zh": "Anthropic表示，其人工智能尚未突破现行加密标准"
+      },
+      "summary": {
+        "en": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a…",
+        "zh": "周日清晨（或周六深夜），Anthropic软件工程师Steve Weis在X上发布了一条神秘的帖子：“密码学事件审查小组”，随后附上了一个链接……"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-01T06:19:21+08:00",
+      "title": {
+        "en": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+        "zh": "由于 Valve 被 AI 垃圾淹没，2 月的 Steam Next Fest 被取消"
+      },
+      "summary": {
+        "en": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+        "zh": "平台审核流程无法跟上“近期游戏的大量增加”。"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-01T02:19:07+08:00",
+      "title": {
+        "en": "AI has helped crack the No. 1 problem in math. What now?",
+        "zh": "人工智能已帮助解决了数学领域的头号难题。接下来会怎样？"
+      },
+      "summary": {
+        "en": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Par…",
+        "zh": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。如需第一时间在收件箱中收到此类文章，请在此处订阅。在英国议会举行的一次会议上……"
+      }
+    },
+    {
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "published": "2026-11-30T16:00:00+08:00",
+      "title": {
+        "en": "Netomi unlocks the agentic web for the enterprise",
+        "zh": "Netomi 为企业解锁代理网络"
+      },
+      "summary": {
+        "en": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+        "zh": "Netomi 的 Agentic 数字体验工作室利用 OpenAI 的尖端智能技术，在每位客户探索品牌数字世界时为其塑造个性化体验。"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "published": "2026-11-24T21:07:53+08:00",
+      "title": {
+        "en": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+        "zh": "从谱图到结构：使用质谱技术为 Google Antigravity 鉴定分子"
+      },
+      "summary": {
+        "en": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+        "zh": "质谱技能使科学家能够使用 Google Antigravity 来解释串联质谱。"
+      }
+    }
+  ]
+}
