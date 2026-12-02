@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-03",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-03T01:14:42.968139+08:00",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T01:02:00+08:00",
+      "title": {
+        "en": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "zh": "Sonar首席执行官Tariq Shaukat表示，人工智能软件工厂仍需要人类的帮助"
+      },
+      "summary": {
+        "en": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+        "zh": "“至少在可预见的未来，人类在确保编码代理拥有正确的信息和正确的语境方面将发挥巨大作用。”"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T00:55:23+08:00",
+      "title": {
+        "en": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+        "zh": "用一个词来形容英伟达首席执行官黄仁勋的听证会：糟糕"
+      },
+      "summary": {
+        "en": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+        "zh": "在长达12小时的闭门作证中，黄仁勋承认将芯片转运至中国。他还作证称，JD·万斯曾向英伟达董事会施压，要求让他官复原职。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge AI",
+      "published": "2026-12-03T00:00:00+08:00",
+      "title": {
+        "en": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+        "zh": "Instagram 禁止在推荐中显示“未加标签的逼真 AI 内容”"
+      },
+      "summary": {
+        "en": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says…",
+        "zh": "Meta正在推出新规则，以帮助Instagram和Facebook用户避免在动态中看到未明确标注的AI虚假内容。在今天宣布的新变化中，Meta表示……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "source": "The Verge AI",
+      "published": "2026-12-02T22:30:00+08:00",
+      "title": {
+        "en": "OpenAI just dropped the cost of Dots by $80 a month",
+        "zh": "OpenAI 刚刚将 Dots 的费用下调了每月 80 美元"
+      },
+      "summary": {
+        "en": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were…",
+        "zh": "OpenAI宣布，从今天起，OpenAI的Dots AI代理将面向ChatGPT每月20美元的Plus会员开放。OpenAI最初于9月推出了Dots，但它们……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
+      "source": "MarkTechPost",
+      "published": "2026-12-02T22:24:20+08:00",
+      "title": {
+        "en": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
+        "zh": "2026 年 AWS 替代方案对比：按实际成本排名 10 大更便宜的云服务"
+      },
+      "summary": {
+        "en": "The cheapest AWS alternatives in December 2026 are DigitalOcean, Akamai Cloud, Vultr, Oracle Cloud and OVHcloud for servers. For storage, use Cloudflare R2 and Backblaze B2. For G…",
+        "zh": "2026 年 12 月，最便宜的 AWS 替代方案是 DigitalOcean、Akamai Cloud、Vultr、Oracle Cloud 和 OVHcloud（服务器）。对于存储，请使用 Cloudflare R2 和 Backblaze B2。对于 G……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
+      "source": "MarkTechPost",
+      "published": "2026-12-02T21:42:13+08:00",
+      "title": {
+        "en": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+        "zh": "阿里巴巴通义千问发布全双工语音模型Qwen-Audio-3.1-Live，可在代理工作时进行语音对话"
+      },
+      "summary": {
+        "en": "Alibaba’s Qwen team has released Qwen-Audio-3.1-Live, a full-duplex speech model for live calls and task work. Qwen-Audio-3.1-Live is a hosted voice service that listens, speaks a…",
+        "zh": "阿里巴巴的Qwen团队发布了Qwen-Audio-3.1-Live，这是一款用于实时通话和任务工作的全双工语音模型。Qwen-Audio-3.1-Live 是一项托管语音服务，能够聆听、说话……"
+      }
+    },
+    {
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
+      "published": "2026-12-02T08:00:00+08:00",
+      "title": {
+        "en": "Bringing dots to more people in ChatGPT",
+        "zh": "将点号带给更多使用 ChatGPT 的人"
+      },
+      "summary": {
+        "en": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+        "zh": "Dots现已在全球范围内随ChatGPT Plus提供。拥有一位主动型助手，为您处理日常事务，跨应用程序工作，并在家中和工作中提供帮助。"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-02T03:17:08+08:00",
+      "title": {
+        "en": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+        "zh": "别管夸大其词。以下是Anthropic的加密论文的真正含义。"
+      },
+      "summary": {
+        "en": "New algorithm is wildly impractical. Here's why it matters anyway.",
+        "zh": "新算法完全不切实际。但它之所以重要，原因如下。"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "published": "2026-12-02T01:01:46+08:00",
+      "title": {
+        "en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "zh": "CellGemma：预测细胞反应，助力加速癌症研究"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-01T23:00:00+08:00",
+      "title": {
+        "en": "Building the next cognitive network",
+        "zh": "构建下一代认知网络"
+      },
+      "summary": {
+        "en": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for…",
+        "zh": "几十年来，经典的二进制计算一直是现代数字技术的基础。这种基于规则的确定性系统具有高度的精确性和可预测性，非常适合……"
+      }
+    }
+  ]
+}
