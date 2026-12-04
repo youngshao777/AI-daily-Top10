@@ -5,71 +5,97 @@
     "zh": "AI",
     "en": "AI"
   },
-  "generatedAt": "2026-12-04T05:19:53.375307+08:00",
+  "generatedAt": "2026-12-04T18:55:16.647399+08:00",
   "items": [
     {
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge AI",
-      "published": "2026-12-04T04:22:46+08:00",
-      "title": {
-        "en": "OpenAI slapped with a human rights complaint over its climate pollution",
-        "zh": "OpenAI因气候污染问题而被提起人权申诉"
-      },
-      "summary": {
-        "en": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human…",
-        "zh": "根据向联合国人权理事会提交的一份新投诉，OpenAI未能防止因耗能型人工智能数据中心对气候变化的影响而造成的“人权侵害”……"
-      }
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-04T03:59:55+08:00",
-      "title": {
-        "en": "The most important indicator in AI hasn’t turned red yet",
-        "zh": "人工智能领域最重要的指标尚未亮红灯"
-      },
-      "summary": {
-        "en": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-        "zh": "在计算市场评估英伟达状况之际，备受关注的GPU租赁价格保持稳定。"
-      }
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-04T03:52:11+08:00",
-      "title": {
-        "en": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-        "zh": "英伟达首席执行官黄仁勋将芯片走私归咎于供应链“漏洞”"
-      },
-      "summary": {
-        "en": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-        "zh": "英伟达首席执行官黄仁勋周四在参议院听证会上作证称，如果客户出售其芯片，该公司将无法可靠地追踪这些芯片。"
-      }
-    },
-    {
-      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "source": "The Verge AI",
-      "published": "2026-12-04T02:00:00+08:00",
-      "title": {
-        "en": "Google has a new game-making tool for ‘co-creation’ with AI",
-        "zh": "谷歌推出一款用于与人工智能“共同创作”的新游戏制作工具"
-      },
-      "summary": {
-        "en": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini…",
-        "zh": "根据一篇博客文章，谷歌宣布推出一款名为Pillowfort的新型实验性AI游戏制作工具，该工具旨在“与AI共同创作”。Pillowfort 由 Gemini 提供支持……"
-      }
-    },
-    {
-      "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+      "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
       "source": "MarkTechPost",
-      "published": "2026-12-04T00:11:33+08:00",
+      "published": "2026-12-04T18:50:28+08:00",
       "title": {
-        "en": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
-        "zh": "NVIDIA 发布 CodonFM 5B，一款开放的密码子级 RNA 基础模型"
+        "en": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+        "zh": "阿里巴巴发布Qwen4-35B-A3B：具有100万上下文的开放权重MoE模型"
       },
       "summary": {
-        "en": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open Codon-Lev…",
-        "zh": "NVIDIA发布了CodonFM 5B和5B-CDWT，这是两个用于mRNA设计和变异体评分的开放式48.5亿参数密码子级RNA模型。文章《NVIDIA发布CodonFM 5B，一款开放的密码子级……》"
+        "en": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.…",
+        "zh": "阿里巴巴的Qwen团队发布了Qwen4-35B-A3B，这是一款采用Apache 2.0许可证的开放权重MoE模型，具有30亿个激活参数、原生100万个token的上下文以及文本、图像和视频输入。它优于 Qwen3……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+      "source": "MarkTechPost",
+      "published": "2026-12-04T16:17:08+08:00",
+      "title": {
+        "en": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+        "zh": "Google AI发布MedGemma 2：一款具备工具调用功能的开放式医疗AI模型"
+      },
+      "summary": {
+        "en": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and lap…",
+        "zh": "Google发布了基于Gemma 4的开放权重医疗模型MedGemma 2。26B MoE 在 MedAgentBench 上的得分为 86.3，而 E4B 版本则可在手机、平板电脑和笔记本电脑上离线运行……"
+      }
+    },
+    {
+      "link": "https://arxiv.org/abs/2612.04372",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-04T13:00:00+08:00",
+      "title": {
+        "en": "Knowledge compression and reuse in AI and human contributions to mathematics",
+        "zh": "人工智能中的知识压缩与重用以及人类对数学的贡献"
+      },
+      "summary": {
+        "en": "arXiv:2612.04372v1 Announce Type: new Abstract: Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if…",
+        "zh": "arXiv:2612.04372v1 公告类型：新摘要：科学是积累性的。因此，人工智能体现在产生的丰富成果只有在……的情况下，才对科学进步有用。"
+      }
+    },
+    {
+      "link": "https://arxiv.org/abs/2612.04420",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-04T13:00:00+08:00",
+      "title": {
+        "en": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+        "zh": "普遍一致性的不可能：必须牺牲什么？"
+      },
+      "summary": {
+        "en": "arXiv:2612.04420v1 Announce Type: new Abstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing bre…",
+        "zh": "arXiv:2612.04420v1 公告类型：新文章摘要：人工智能对齐通常被框定为一个固定目标：人工智能系统学习人们的意愿，然后进行优化。这种框定……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T08:35:52+08:00",
+      "title": {
+        "en": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "zh": "英伟达首席执行官黄仁勋的信誉在参议院受到打击"
+      },
+      "summary": {
+        "en": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Meg…",
+        "zh": "来自两党的参议员对英伟达首席执行官黄仁勋的信誉提出质疑，就向中国走私芯片、他与特朗普的关系以及他与前Meg……的婚外情向他施压。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge AI",
+      "published": "2026-12-04T07:15:00+08:00",
+      "title": {
+        "en": "Silicon Valley, is this your king?",
+        "zh": "硅谷，这是你们的王者吗？"
+      },
+      "summary": {
+        "en": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he wa…",
+        "zh": "你知道，很多人工智能的鼓吹者都告诉我，黄仁勋是一位不可或缺的天才，Nvidia——不，是整个人工智能行业——都离不开他，他……"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-04T05:38:30+08:00",
+      "title": {
+        "en": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+        "zh": "在人工智能玩具向儿童传授刀具和性知识后，亚马逊收紧了安全规则"
+      },
+      "summary": {
+        "en": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+        "zh": "由聊天机器人驱动的玩具在销售前需要“预先批准”和内容过滤。"
       }
     },
     {
@@ -95,33 +121,7 @@
       },
       "summary": {
         "en": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to d…",
-        "zh": "优秀设计的黄金法则在于：最巧妙的解决方案几乎是隐形的。设计精良的交通系统能够将乘客送达目的地，而无需他们……"
-      }
-    },
-    {
-      "link": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
-      "source": "MarkTechPost",
-      "published": "2026-12-03T16:52:35+08:00",
-      "title": {
-        "en": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
-        "zh": "NVIDIA 开源 Kumo 引擎，用于在关系数据库上训练 GNN"
-      },
-      "summary": {
-        "en": "NVIDIA Kumo Engine is an Apache 2.0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on bil…",
-        "zh": "NVIDIA Kumo Engine 是一款基于 Apache 2.0 的 Python 和 Rust 引擎，可将关系表转换为磁盘上的图，从 NVMe 中采样时间正确的邻域，并在数十亿个节点和边上训练 GNN……"
-      }
-    },
-    {
-      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "source": "Ars Technica AI",
-      "published": "2026-12-02T03:17:08+08:00",
-      "title": {
-        "en": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-        "zh": "抛开夸大其词的说法。以下是Anthropic的加密论文的真正含义。"
-      },
-      "summary": {
-        "en": "New algorithm is wildly impractical. Here's why it matters anyway.",
-        "zh": "新算法极其不切实际。但它之所以重要，原因如下。"
+        "zh": "优秀设计的黄金法则在于：最巧妙的解决方案几乎是隐形的。一个设计精良的公共交通系统能够将乘客送达目的地，而无需他们……"
       }
     },
     {
@@ -130,7 +130,7 @@
       "published": "2026-12-02T01:01:46+08:00",
       "title": {
         "en": "CellGemma: Predicting cell responses to help accelerate cancer research",
-        "zh": "CellGemma：预测细胞反应，助力加速癌症研究"
+        "zh": "CellGemma：预测细胞反应，帮助加速癌症研究"
       },
       "summary": {
         "en": "",
