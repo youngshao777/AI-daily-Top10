@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-06",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-06T10:57:50.288805+08:00",
+  "items": [
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge AI",
+      "published": "2026-12-06T06:46:47+08:00",
+      "title": {
+        "en": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "zh": "布鲁克林艺术空间在举办Palantir假日派对后遭遇强烈反弹"
+      },
+      "summary": {
+        "en": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists…",
+        "zh": "位于布鲁克林红钩区的非营利艺术场所Pioneer Works在举办Palantir的假日派对后，正面临激烈的反弹，并被迫道歉。数十名艺术家……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-06T04:22:40+08:00",
+      "title": {
+        "en": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "zh": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”"
+      },
+      "summary": {
+        "en": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "zh": "OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge AI",
+      "published": "2026-12-06T03:49:32+08:00",
+      "title": {
+        "en": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "zh": "OpenAI和Anthropic发现了互联网加密技术的“弱点”"
+      },
+      "summary": {
+        "en": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into t…",
+        "zh": "OpenAI和Anthropic发布了一份联合声明，称他们各自发现了互联网安全所依赖的加密技术中的漏洞。这些缺陷已根植于……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-06T02:51:03+08:00",
+      "title": {
+        "en": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "zh": "YouTube表示，将从订阅收入中剔除“完全由人工智能生成”的曲目"
+      },
+      "summary": {
+        "en": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "zh": "YouTube没有删除或完全取消AI生成音乐的变现功能。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "source": "MarkTechPost",
+      "published": "2026-12-05T23:18:20+08:00",
+      "title": {
+        "en": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+        "zh": "Sakana AI推出统一的几何深度学习框架HilbNets"
+      },
+      "summary": {
+        "en": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special c…",
+        "zh": "Sakana AI 和 4 所大学推出了 HilbNets，这是一个几何深度学习框架，其中每个点都可以承载一个完整的函数。GCN、层叠网络和规范网络成为特殊的……"
+      }
+    },
+    {
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "published": "2026-12-05T17:00:00+08:00",
+      "title": {
+        "en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "zh": "OpenAI和Anthropic关于密码学最新进展的联合声明"
+      },
+      "summary": {
+        "en": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "zh": "OpenAI 和 Anthropic 报告了某些在线加密技术的弱点，并支持更快地采用不受影响的美国国家标准与技术研究院（NIST）后量子标准。"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-05T06:52:03+08:00",
+      "title": {
+        "en": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+        "zh": "加利福尼亚州对厌倦聊天机器人的顾客说：从2027年起，您可以要求与人工客服代表通话"
+      },
+      "summary": {
+        "en": "Large companies must offer a real person within 15 minutes or schedule a call.",
+        "zh": "大公司必须在 15 分钟内提供真人服务，或安排通话时间。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+      "source": "MarkTechPost",
+      "published": "2026-12-05T00:37:31+08:00",
+      "title": {
+        "en": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+        "zh": "Mistral AI发布Crashtral，一款15亿参数的碰撞模拟基础模型"
+      },
+      "summary": {
+        "en": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to…",
+        "zh": "Mistral AI发布了Crashtral，这是一款拥有15亿个参数的物理基础模型，可预测整车正面碰撞的变形、应力和塑性应变。微调需要 6.8 倍……"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-03T22:00:00+08:00",
+      "title": {
+        "en": "Rethinking governance for AI at scale",
+        "zh": "大规模重新思考人工智能治理"
+      },
+      "summary": {
+        "en": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to d…",
+        "zh": "优秀设计的黄金法则在于：最巧妙的解决方案几乎是隐形的。一个设计精良的公共交通系统能够将乘客送达目的地，而无需他们……"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "published": "2026-12-02T01:01:46+08:00",
+      "title": {
+        "en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "zh": "CellGemma：预测细胞反应，助力加速癌症研究"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    }
+  ]
+}
