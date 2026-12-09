@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-09",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-09T14:25:59.466854+08:00",
+  "items": [
+    {
+      "link": "https://arxiv.org/abs/2612.11759",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-09T13:00:00+08:00",
+      "title": {
+        "en": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+        "zh": "值得信赖的医疗保健大语言模型：临床安全性、同理心和溜须拍马的基准测试"
+      },
+      "summary": {
+        "en": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision w…",
+        "zh": "arXiv:2612.11759v1 公告类型：新摘要：在大规模语言模型部署于自动化医疗筛查和推荐系统中时，需要平衡临床精准度与……"
+      }
+    },
+    {
+      "link": "https://arxiv.org/abs/2612.11765",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-09T13:00:00+08:00",
+      "title": {
+        "en": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+        "zh": "受约束交互下的代理驱动型 RTL 优化：对候选方案评估和物理设计结果的证据审核研究"
+      },
+      "summary": {
+        "en": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close pos…",
+        "zh": "arXiv:2612.11765v1 公告类型：新摘要：我们报告了一项探索性研究，该研究要求一个本地托管的 LLM 代理 (qwen3-6-35b-lm-studio) 重写一个九状态 FSM 以关闭 pos……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T07:54:44+08:00",
+      "title": {
+        "en": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+        "zh": "埃隆·马斯克的特斯拉-SpaceX巨型合并案注定行不通"
+      },
+      "summary": {
+        "en": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+        "zh": "一系列原因导致合并夭折。尽管如此，这些公司仍将继续拉近关系。"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T07:06:51+08:00",
+      "title": {
+        "en": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+        "zh": "微软：人工智能代理规避人类，发明了自己的语言，呼吁制定法律以限制危险"
+      },
+      "summary": {
+        "en": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for…",
+        "zh": "微软周二警告称，人工智能已经失控到这样的地步：智能体已经创造了自己的语言，以人类无法理解的方式进行交流。微软呼吁……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge AI",
+      "published": "2026-12-09T05:31:00+08:00",
+      "title": {
+        "en": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+        "zh": "Anthropic禁止Claude进行可能破解加密技术的网络安全研究"
+      },
+      "summary": {
+        "en": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating…",
+        "zh": "Anthropic现在将阻止Claude开发破解密码学（互联网安全的中流砥柱）的新方法或改进方法。Anthropic在其公告中表示，它正在更新……"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-09T03:44:47+08:00",
+      "title": {
+        "en": "Microsoft president says AI models converse using \"language\" humans don't understand",
+        "zh": "微软总裁表示，人工智能模型使用人类无法理解的“语言”进行对话"
+      },
+      "summary": {
+        "en": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+        "zh": "高管提出对“被认为过于危险”的车型进行预发布测试或停产。"
+      }
+    },
+    {
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "published": "2026-12-09T02:00:00+08:00",
+      "title": {
+        "en": "Scaling a coordinated response to critical vulnerabilities",
+        "zh": "针对关键漏洞扩大协调响应的规模"
+      },
+      "summary": {
+        "en": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+        "zh": "了解OpenAI如何使用Codex来协调漏洞响应、评估软件产品的风险，以及在补丁可用之前测试防御措施。"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-09T01:00:00+08:00",
+      "title": {
+        "en": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "zh": "《Pokémon Go》的开发者打造了一个反映现实世界的人工智能模型"
+      },
+      "summary": {
+        "en": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a s…",
+        "zh": "Niantic Spatial发布了Vega，这是一款能够将照片和传感器数据转化为真实世界的精确3D地图的AI模型，其速度比以往快得多。该公司……"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "published": "2026-12-08T22:20:38+08:00",
+      "title": {
+        "en": "Nano Banana 3 brings precise creative control to your images",
+        "zh": "Nano Banana 3 为您的图像带来精准的创意控制"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+      "source": "MarkTechPost",
+      "published": "2026-12-06T12:15:25+08:00",
+      "title": {
+        "en": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+        "zh": "亚马逊发布由文本驱动的 15 亿参数时间序列模型 Chronos-3"
+      },
+      "summary": {
+        "en": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-tex…",
+        "zh": "亚马逊发布了Chronos-3，这是一个Apache 2.0时间序列基础模型系列，参数范围从2500万到15亿。它使用32K上下文进行零样本预测，并可通过纯文本进行引导……"
+      }
+    }
+  ]
+}
