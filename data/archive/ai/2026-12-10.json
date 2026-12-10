@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-10",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-10T18:08:46.903963+08:00",
+  "items": [
+    {
+      "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+      "source": "MarkTechPost",
+      "published": "2026-12-10T12:21:02+08:00",
+      "title": {
+        "en": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+        "zh": "MiniMax 开源 MFlashKV，一款 HBM 速度的 SSD KV 缓存引擎"
+      },
+      "summary": {
+        "en": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled…",
+        "zh": "MiniMax 已将 MFlashKV 开源，这是一款由 GPU 驱动的 NVMe 引擎，用于从 SSD 提供稀疏注意力 KV 缓存。在 MiniMax-M4 代理跟踪中，它与全 HBM 吞吐量相匹配，然后进行了扩展……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T10:00:00+08:00",
+      "title": {
+        "en": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+        "zh": "Carl Pei表示，Nothing计划在人工智能可穿戴设备领域成为一个挑战者，仅此而已。"
+      },
+      "summary": {
+        "en": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+        "zh": "裴说，Nothing在流程上还不是一家原生人工智能公司，他希望公司在这方面能更快地发展。"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T08:38:14+08:00",
+      "title": {
+        "en": "Nvidia just issued a slew of new warnings about problems with its business",
+        "zh": "英伟达刚刚发布了一系列有关其业务问题的新警告"
+      },
+      "summary": {
+        "en": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+        "zh": "英伟达的官方10-Q报告中充满了各种警告和对自身业务问题的承认，涉及的范围从出口合规到中国销售，再到新云业务的困境。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+      "source": "MarkTechPost",
+      "published": "2026-12-10T07:43:06+08:00",
+      "title": {
+        "en": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+        "zh": "Cohere发布Transcribe 2.0和4.5亿参数的Nano语音识别模型"
+      },
+      "summary": {
+        "en": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and r…",
+        "zh": "Cohere Transcribe 2.0是一款20亿参数的开放权重语音识别模型，具有单词时间戳功能，支持14种语言，采用Apache 2.0许可证。4.5 亿参数的 Nano 版本面向消费类设备和……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge AI",
+      "published": "2026-12-10T07:19:04+08:00",
+      "title": {
+        "en": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+        "zh": "OpenAI表示，ChatGPT对涉及“暴力风险”的对话采取了新的干预措施"
+      },
+      "summary": {
+        "en": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending co…",
+        "zh": "OpenAI详细介绍了ChatGPT中的新安全措施，旨在干预“持续表现出对暴力感兴趣且令人担忧”的对话，包括自动聊天警告、终止……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "source": "The Verge AI",
+      "published": "2026-12-10T02:20:18+08:00",
+      "title": {
+        "en": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+        "zh": "Matthew Prince的安全警告让X陷入了加密货币与Cloudflare的对峙"
+      },
+      "summary": {
+        "en": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-…",
+        "zh": "Cloudflare首席执行官Matthew Prince在X上引发轩然大波，由于他含糊地暗示比特币存在安全漏洞，加密货币社区对他群起而攻之。周二，普林斯引用……"
+      }
+    },
+    {
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "published": "2026-12-10T02:00:00+08:00",
+      "title": {
+        "en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "zh": "OpenAI与Moonshot合作，推出早期干预措施，以帮助预防与暴力相关的伤害"
+      },
+      "summary": {
+        "en": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+        "zh": "了解OpenAI和Moonshot如何通过聊天中的警告和临时暂停账户来加强ChatGPT的防护措施，以帮助防止与暴力相关的伤害。"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-09T22:54:05+08:00",
+      "title": {
+        "en": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "zh": "一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们核实了这一预测是否正中靶心"
+      },
+      "summary": {
+        "en": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how…",
+        "zh": "2025年4月，一家名为AI Futures Project的非营利研究机构发布了一份颇具影响力的报告，名为《AI 2027》，该报告试图以极其详细的方式预测……"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-09T03:44:47+08:00",
+      "title": {
+        "en": "Microsoft president says AI models converse using \"language\" humans don't understand",
+        "zh": "微软总裁表示，人工智能模型使用人类无法理解的“语言”进行对话"
+      },
+      "summary": {
+        "en": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+        "zh": "高管提出对“被认为过于危险”的模型进行预发布测试或暂停。"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "published": "2026-12-08T22:20:38+08:00",
+      "title": {
+        "en": "Nano Banana 3 brings precise creative control to your images",
+        "zh": "Nano Banana 3 为您的图像带来精准的创意控制"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    }
+  ]
+}
