@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-11",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-11T19:23:11.942715+08:00",
+  "items": [
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge AI",
+      "published": "2026-12-11T17:07:13+08:00",
+      "title": {
+        "en": "After outcry, Chamberlain decides it doesn’t own your data",
+        "zh": "在引发强烈抗议后，Chamberlain决定不拥有您的数据"
+      },
+      "summary": {
+        "en": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new…",
+        "zh": "周五，我们曾向您介绍过车库门遥控器巨头Chamberlain如何在新的……中似乎给自己颁发了一张永久许可证，允许其对您的数据为所欲为，包括用于训练人工智能。"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-11T15:41:20+08:00",
+      "title": {
+        "en": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "zh": "AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序"
+      },
+      "summary": {
+        "en": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+        "zh": "Instinct并不是唯一一款被WhatsApp下架的AI代理；Twin等初创公司旗下的产品也同样被下架。"
+      }
+    },
+    {
+      "link": "https://arxiv.org/abs/2612.15599",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-11T13:00:00+08:00",
+      "title": {
+        "en": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+        "zh": "评估结果是否是设计选择的产物？从生成式人工智能简历筛选的审计研究中汲取的经验教训"
+      },
+      "summary": {
+        "en": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input type…",
+        "zh": "arXiv:2612.15599v1 公告类型：新摘要：生成式人工智能支持极其多样化的任务、任务表述方式的多样性以及广泛的输入类型……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+      "source": "MarkTechPost",
+      "published": "2026-12-11T11:32:19+08:00",
+      "title": {
+        "en": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+        "zh": "Sakana AI AutoSim 将物理数据转换为可执行的模拟代码"
+      },
+      "summary": {
+        "en": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ah…",
+        "zh": "Sakana AI发布了AutoSim，这是一个开源框架，其中的编码代理可以根据数据编写可读的物理模拟器。在20个数据集中的9个中，它实现了最低的最终步骤误差，啊……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-11T08:55:42+08:00",
+      "title": {
+        "en": "Nvidia’s stock gives back its Huang bump entirely",
+        "zh": "英伟达的股价完全回吐了黄仁勋效应带来的涨幅"
+      },
+      "summary": {
+        "en": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+        "zh": "11月23日，黄仁勋受到了英雄般的欢迎。不到三周后，英伟达的股价几乎回吐了当时带来的所有涨幅。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge AI",
+      "published": "2026-12-11T05:59:56+08:00",
+      "title": {
+        "en": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "zh": "HomeView 的首次重大更新让您能够与 ChatGPT 和 Claude 等 AI 助手聊天"
+      },
+      "summary": {
+        "en": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major…",
+        "zh": "得益于今天发布的HomeView软件版本27.3（这是首个重大……），Apple现在允许HomeView用户与ChatGPT、Gemini和Claude等第三方AI聊天机器人进行对话。"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-11T03:48:22+08:00",
+      "title": {
+        "en": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+        "zh": "亚马逊将于2027年推出移动人工智能设备。帕纳伊表示，顾客“想要这样的产品”。"
+      },
+      "summary": {
+        "en": "Panos Panay hints at smart glasses and various form factors.",
+        "zh": "帕诺斯·帕奈暗示了智能眼镜和各种外形规格。"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Google DeepMind",
+      "published": "2026-12-11T01:06:40+08:00",
+      "title": {
+        "en": "Accurate, robust transcription for real-world audio",
+        "zh": "针对真实音频的准确、稳健的转录"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "published": "2026-12-10T23:00:00+08:00",
+      "title": {
+        "en": "Investing in San Francisco",
+        "zh": "在旧金山投资"
+      },
+      "summary": {
+        "en": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "zh": "OpenAI 将向住房加速基金提供最高 1 亿美元的贷款。其目标是帮助旧金山停滞不前的住房项目破土动工。"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-09T22:54:05+08:00",
+      "title": {
+        "en": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "zh": "一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们核实了这一预测是否正在成为现实"
+      },
+      "summary": {
+        "en": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how…",
+        "zh": "2025年4月，一家名为AI Futures Project的非营利研究机构发布了一份名为《AI 2027》的具有影响力的报告，该报告试图以极其详细的方式预测……"
+      }
+    }
+  ]
+}
