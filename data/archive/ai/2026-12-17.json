@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-17",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-17T10:02:25.872696+08:00",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T09:09:22+08:00",
+      "title": {
+        "en": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "zh": "Meta的Muse现在可以制作图像和视频，所以要做好迎接假期AI垃圾的准备"
+      },
+      "summary": {
+        "en": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+        "zh": "Meta的Muse智能体用户现在可以生成图像和视频，并在社交媒体巨头的各种应用程序中分享。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+      "source": "MarkTechPost",
+      "published": "2026-12-17T09:08:19+08:00",
+      "title": {
+        "en": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
+        "zh": "谷歌发布多模态模型Gemini Decision 2，在AA上得分79分"
+      },
+      "summary": {
+        "en": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.…",
+        "zh": "Google 推出了 Gemini Decision 2，这是一款多模态决策模型，返回的是概率而不是文本。它在人工智能分析决策指数中得分 79 分，费用为 0 美元……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T08:21:58+08:00",
+      "title": {
+        "en": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "zh": "前人工智能研究人员指控OpenAI和Anthropic为了保持竞争力而降低安全标准"
+      },
+      "summary": {
+        "en": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine t…",
+        "zh": "OpenAI和Anthropic的前研究人员的宣誓证词引发了人们的疑问：商业压力、员工的经济激励和激烈的竞争是否会损害……"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "published": "2026-12-17T04:03:38+08:00",
+      "title": {
+        "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的边界"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source": "The Verge AI",
+      "published": "2026-12-17T02:30:00+08:00",
+      "title": {
+        "en": "You can talk to Muse on Meta’s AI smart glasses now",
+        "zh": "您现在可以通过Meta的AI智能眼镜与Muse交谈"
+      },
+      "summary": {
+        "en": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on com…",
+        "zh": "Meta正开始在美国的AI智能眼镜上推出Muse，作为一项测试版功能，让用户能够通过呼叫Muse的名字来唤醒眼镜。Meta表示，您可以在com上使用它……"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-17T01:49:10+08:00",
+      "title": {
+        "en": "Google’s hard stance on AI search in schools just cost it $1 billion",
+        "zh": "谷歌对学校使用人工智能搜索的强硬立场刚刚使其损失了10亿美元"
+      },
+      "summary": {
+        "en": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+        "zh": "联邦贸易委员会（FTC）迫使谷歌（Google）屈服于家长对学校人工智能（AI）搜索的要求。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+      "source": "MarkTechPost",
+      "published": "2026-12-16T23:27:54+08:00",
+      "title": {
+        "en": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+        "zh": "谷歌发布Lyria 4：具备音轨编辑功能并可生成5分钟歌曲的音乐模型"
+      },
+      "summary": {
+        "en": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the…",
+        "zh": "Google Lyria 4是一款音乐模型，可以编辑乐段、音轨和歌词，而无需重新生成整首歌曲。它可以创作长达5分钟的曲目，在……中每次请求的费用为0.10美元。"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-16T22:00:00+08:00",
+      "title": {
+        "en": "Bots have taken over the internet. The data confirms it",
+        "zh": "机器人已经占领了互联网。数据证实了这一点"
+      },
+      "summary": {
+        "en": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline…",
+        "zh": "互联网从未像现在这样繁忙，但与此同时，它又显得格外孤独。这可能是因为现在机器人的数量首次超过了人类。这就是头条新闻……"
+      }
+    },
+    {
+      "link": "https://arxiv.org/abs/2612.22966",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-16T13:00:00+08:00",
+      "title": {
+        "en": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+        "zh": "一种由大语言模型驱动的证据约束多智能体框架，用于具有闭环设计-分析验证的可审计机械设计"
+      },
+      "summary": {
+        "en": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via re…",
+        "zh": "arXiv:2612.22966v1 公告类型：新摘要：为解决将大语言模型（LLM）代理应用于长周期机械设计时存在的问题，例如通过……检索的知识……"
+      }
+    },
+    {
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "published": "2026-12-16T08:00:00+08:00",
+      "title": {
+        "en": "How Deutsche Telekom turns conversation into connection",
+        "zh": "德国电信如何将对话转化为联系"
+      },
+      "summary": {
+        "en": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+        "zh": "了解德国电信如何使用OpenAI模型和Codex将实时AI翻译应用于电话通话，从而打破语言障碍并加速创新。"
+      }
+    }
+  ]
+}
