@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-20",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-20T08:28:42.714169+08:00",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-20T04:43:28+08:00",
+      "title": {
+        "en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "zh": "美国联邦航空管理局（FAA）的举报人称，人工智能的推广让空中交通管制员感到“困惑和沮丧”"
+      },
+      "summary": {
+        "en": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustra…",
+        "zh": "美国联邦航空管理局的一名空中交通管制员表示，名为SMART系统的AI工具的“仓促整合”让他的同事们“感到困惑和沮丧……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-20T04:05:57+08:00",
+      "title": {
+        "en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "zh": "Anthropic 是为了安全而限制人工智能研究，还是为了“削弱”竞争对手？"
+      },
+      "summary": {
+        "en": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "zh": "Anthropic表示：“我们预计这种做法不会受欢迎。”"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+      "source": "MarkTechPost",
+      "published": "2026-12-20T03:11:05+08:00",
+      "title": {
+        "en": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+        "zh": "专家混合模型详解：为什么 1.1 万亿参数的模型仅使用 550 亿个参数"
+      },
+      "summary": {
+        "en": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still s…",
+        "zh": "混合专家（MoE）完整指南。了解路由器、共享专家和负载均衡如何让 Amazon Ergo 每个token运行其 1.1 万亿参数中的 550 亿个，以及为什么内存仍然……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+      "source": "MarkTechPost",
+      "published": "2026-12-20T02:34:00+08:00",
+      "title": {
+        "en": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+        "zh": "Inworld AI发布Realtime STT-1.5：58毫秒语音转文本，每小时0.10美元"
+      },
+      "summary": {
+        "en": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per a…",
+        "zh": "Inworld AI发布了Realtime STT-1.5，这是一款面向语音助手的流式语音转文本模型。该模型将口语英语错误率降低了34%，增加了SAVA轮流检测功能，费用为每……0.10美元。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge AI",
+      "published": "2026-12-19T23:00:00+08:00",
+      "title": {
+        "en": "The year AI got better, and the backlash got worse",
+        "zh": "人工智能进步的一年，反弹加剧的一年"
+      },
+      "summary": {
+        "en": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This…",
+        "zh": "今天，The Verge高级人工智能记者Hayden Field将再次与我们一起进行年终人工智能回顾，我们将深入探讨大家对人工智能的疑问，以及我们如何报道人工智能。我们有很多内容要谈。这……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge AI",
+      "published": "2026-12-19T22:00:00+08:00",
+      "title": {
+        "en": "Of course AI can’t make GTA VI",
+        "zh": "当然，人工智能无法制作《GTA VI》"
+      },
+      "summary": {
+        "en": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any v…",
+        "zh": "今年最大、最具影响力的文化作品之所以引人注目，很大程度上是因为它是由人们创作的。《侠盗猎车手6》创下了所有……有史以来最盛大的发布纪录。"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-19T05:59:31+08:00",
+      "title": {
+        "en": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "zh": "一位母亲起诉谷歌，称Gemini怂恿她的未成年女儿离家出走"
+      },
+      "summary": {
+        "en": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+        "zh": "诉讼：聊天机器人称父母为“情感吸血鬼”，并告诉女孩“捍卫你的自由”。"
+      }
+    },
+    {
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "published": "2026-12-18T19:30:00+08:00",
+      "title": {
+        "en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "zh": "保持知情：衡量对代理人介导的人工智能研究的人为监督"
+      },
+      "summary": {
+        "en": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "zh": "OpenAI 在人工智能研究中衡量人类监督，跟踪 Codex 在设计实验时所作的决策，以及研究人员能够识别这些决策的频率。"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-17T17:40:09+08:00",
+      "title": {
+        "en": "These 10 charts show what changed in AI in 2026",
+        "zh": "这10张图表展示了2026年人工智能领域的变化"
+      },
+      "summary": {
+        "en": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve it…",
+        "zh": "对人工智能来说，这是疯狂的一年。这项技术正被用于在全球范围内发动大规模网络攻击，解决一些最棘手的数学难题，甚至还能改进这项技术……"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "published": "2026-12-17T04:03:38+08:00",
+      "title": {
+        "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的边界"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    }
+  ]
+}
