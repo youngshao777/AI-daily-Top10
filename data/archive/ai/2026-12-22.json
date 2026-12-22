@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-22",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-22T10:59:53.581123+08:00",
+  "items": [
+    {
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge AI",
+      "published": "2026-12-22T07:05:26+08:00",
+      "title": {
+        "en": "Nvidia scandal propels Congress to crack down on chip exports",
+        "zh": "英伟达丑闻促使国会严厉打击芯片出口"
+      },
+      "summary": {
+        "en": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of…",
+        "zh": "在Nvidia发生大规模安全丑闻后，国会已将三项芯片出口管制法案提交给唐纳德·特朗普总统，该丑闻在……的最后几周使立法者团结起来。"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-22T05:55:48+08:00",
+      "title": {
+        "en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "zh": "微软首席执行官抨击人工智能实验室制造网络安全危机，然后从中牟利"
+      },
+      "summary": {
+        "en": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "zh": "萨蒂亚·纳德拉（Satya Nadella）周日在其个人博客上发表了一篇文章，告诫人工智能实验室，不仅是因为它们造成了这种局面，还因为它们在利用自己一手造成的危机来牟利。"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-22T05:44:38+08:00",
+      "title": {
+        "en": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+        "zh": "Vibe 程序员破解了 Strava 的“年度运动”80 美元付费墙"
+      },
+      "summary": {
+        "en": "Developers are turning free data export into shareable cards.",
+        "zh": "开发者正在将免费数据导出功能转变为可共享的卡片。"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-22T05:35:40+08:00",
+      "title": {
+        "en": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "zh": "OpenAI正在放宽对其模型的限制，以利于网络安全专业人士"
+      },
+      "summary": {
+        "en": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "zh": "面对企业的投诉，OpenAI发布了一种新的网络安全模型，旨在帮助防御者更快地修补其系统。"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-22T03:26:41+08:00",
+      "title": {
+        "en": "Why biologists sense an AI reckoning ahead",
+        "zh": "为什么生物学家预感到人工智能将迎来大 reckoning"
+      },
+      "summary": {
+        "en": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more th…",
+        "zh": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。如需第一时间在收件箱中收到此类文章，请在此处订阅。上周四，Anthropic发布了……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge AI",
+      "published": "2026-12-22T03:00:00+08:00",
+      "title": {
+        "en": "Anthropic debuts new models with controversial restrictions on AI research",
+        "zh": "Anthropic推出新模型，对人工智能研究施加有争议的限制"
+      },
+      "summary": {
+        "en": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the…",
+        "zh": "周一，Anthropic推出了两款新模型——Claude Opus 5.6和Claude Sonnet 5.6，并将其描述为“适用于日常编码和专业工作的更智能模型”。但……"
+      }
+    },
+    {
+      "link": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "published": "2026-12-21T22:00:00+08:00",
+      "title": {
+        "en": "Introducing OpenAI Voyager",
+        "zh": "隆重推出 OpenAI Voyager"
+      },
+      "summary": {
+        "en": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible…",
+        "zh": "OpenAI Voyager 是一项新计划，旨在为公司和研究人员提供接触下一代重大人工智能能力进步的机会，以解决长期存在的问题，并实现此前无法实现的目标……"
+      }
+    },
+    {
+      "link": "https://arxiv.org/abs/2612.29581",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T13:00:00+08:00",
+      "title": {
+        "en": "Consilient persona induction from observed behaviour for user simulation by language models",
+        "zh": "通过语言模型从观察到的行为中归纳出一致性角色，用于用户模拟"
+      },
+      "summary": {
+        "en": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual d…",
+        "zh": "arXiv:2612.29581v1 公告类型：新摘要：如今，语言模型被用于通过模拟来自角色（即简短文本……）的用户来生成所谓的硅样本。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+      "source": "MarkTechPost",
+      "published": "2026-12-21T12:24:45+08:00",
+      "title": {
+        "en": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+        "zh": "Prime Intellect发布INTELLECT-4，一款2840亿参数的开源权重代理模型"
+      },
+      "summary": {
+        "en": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Sma…",
+        "zh": "Prime Intellect发布了INTELLECT-4，这是一款2840亿参数的开放权重MoE模型，以递归语言模型的方式原生训练而成。它在 APEX-Agents 1.1 上领先 6 个开源模型，但落后于 Inkling 2 Sma……"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "published": "2026-12-17T04:03:38+08:00",
+      "title": {
+        "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "zh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的边界"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    }
+  ]
+}
