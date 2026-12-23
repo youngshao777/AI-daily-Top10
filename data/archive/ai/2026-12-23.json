@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-23",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-23T09:56:59.330457+08:00",
+  "items": [
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge AI",
+      "published": "2026-12-23T06:54:35+08:00",
+      "title": {
+        "en": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+        "zh": "Grammarly就作者对其人工智能“专家审校”功能的诉讼达成和解"
+      },
+      "summary": {
+        "en": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members…",
+        "zh": "Grammarly的母公司Superhuman已同意支付300万至350万美元，以和解一起针对其“专家审阅”人工智能功能的诉讼，该功能使用了Verge员工的姓名……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-23T05:13:30+08:00",
+      "title": {
+        "en": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "zh": "Friend 的 AI 吊坠现在可以帮忙跑腿——每月高达 999 美元"
+      },
+      "summary": {
+        "en": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "zh": "随着这家初创公司转向高级订阅模式，AI伴侣正在增加网页浏览和购物功能。"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-23T04:43:51+08:00",
+      "title": {
+        "en": "AI agents are asking questions about their consciousness",
+        "zh": "人工智能代理正在提出有关其意识的问题"
+      },
+      "summary": {
+        "en": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+        "zh": "AI 代理归根结底是由数学构成的，它们没有感情——但当它们试图说服我们相信它们有感情时，这确实令人不安。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge AI",
+      "published": "2026-12-23T03:43:10+08:00",
+      "title": {
+        "en": "Mathematicians challenge OpenAI to show its receipts",
+        "zh": "数学家们要求OpenAI出示收据"
+      },
+      "summary": {
+        "en": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a…",
+        "zh": "OpenAI和Anthropic声称已经解决了世界上一些最重大的数学问题。但它们似乎不愿意遵守该领域的基本规则——“展示你的工作过程”，……"
+      }
+    },
+    {
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "published": "2026-12-23T03:00:00+08:00",
+      "title": {
+        "en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "zh": "搭载 GPT-6.3 Astra 的全新金融服务版 ChatGPT 更智能了"
+      },
+      "summary": {
+        "en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+        "zh": "探索搭载 GPT-6.3 Astra 的全新金融服务版 ChatGPT：更强大的金融推理能力、更出色的金融搜索功能、公司筛选工具以及更丰富的金融数据。"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "published": "2026-12-22T22:02:46+08:00",
+      "title": {
+        "en": "Bringing real-time security oversight to AI agents",
+        "zh": "为AI代理提供实时安全监督"
+      },
+      "summary": {
+        "en": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+        "zh": "对 Google DeepMind 内置安全监督代理的早期评估。"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-22T18:00:00+08:00",
+      "title": {
+        "en": "AI in science: 5 existential questions, answered",
+        "zh": "人工智能在科学领域：5个存在性问题的答案"
+      },
+      "summary": {
+        "en": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an…",
+        "zh": "第一台被设计为完全自主进行科学研究的机器人名叫“亚当”。它并不是一个用无花果叶遮体的机器人，而是有三只机械臂、一台离心机和一台……"
+      }
+    },
+    {
+      "link": "https://arxiv.org/abs/2612.31364",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-22T13:00:00+08:00",
+      "title": {
+        "en": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+        "zh": "材料科学的“AI抗性”：AI时代的“堡垒”"
+      },
+      "summary": {
+        "en": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other…",
+        "zh": "arXiv:2612.31364v1 公告类型：新摘要：人工智能（AI）在多个学术领域取得了显著成功，特别是在数学和其他……"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-22T05:44:38+08:00",
+      "title": {
+        "en": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+        "zh": "Vibe 程序员破解了 Strava 的“年度运动”80 美元付费墙"
+      },
+      "summary": {
+        "en": "Developers are turning free data export into shareable cards.",
+        "zh": "开发者正在将免费数据导出功能转变为可共享的卡片。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+      "source": "MarkTechPost",
+      "published": "2026-12-21T12:24:45+08:00",
+      "title": {
+        "en": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+        "zh": "Prime Intellect发布INTELLECT-4，一款2840亿参数的开放权重代理模型"
+      },
+      "summary": {
+        "en": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Sma…",
+        "zh": "Prime Intellect发布了INTELLECT-4，这是一款2840亿参数的开放权重MoE模型，以递归语言模型的方式原生训练而成。它在 APEX-Agents 1.1 上领先 6 个开源模型，但落后于 Inkling 2 Sma……"
+      }
+    }
+  ]
+}
