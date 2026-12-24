@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-24",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-24T10:15:30.972134+08:00",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-24T06:19:38+08:00",
+      "title": {
+        "en": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "zh": "萨姆·阿尔特曼提议设立一个新的联邦机构，并表示人工智能安全“需要联邦政府的关注”"
+      },
+      "summary": {
+        "en": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "zh": "“在一些重要方面，模型现在比人更聪明。”奥特曼在X上发帖写道。"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-24T02:51:10+08:00",
+      "title": {
+        "en": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "zh": "在Anthropic内部，AI代理主导一切，人类则努力跟上步伐"
+      },
+      "summary": {
+        "en": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from inde…",
+        "zh": "据员工和两份新的独立报告称，作为首家上市的人工智能公司，Anthropic由数万名代理人运营，而人类正竭力追赶……"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-24T02:30:32+08:00",
+      "title": {
+        "en": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+        "zh": "“避免使用美国式英语”：英国法官在被人工智能投诉淹没之际建议使用更好的提示词"
+      },
+      "summary": {
+        "en": "Without good prompts, AI writes too many words too quickly.",
+        "zh": "如果没有好的提示，人工智能会写得太快，字数太多。"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T01:00:00+08:00",
+      "title": {
+        "en": "See the data behind our investigation of deaths at the border",
+        "zh": "查看我们对边境死亡事件调查背后的数据"
+      },
+      "summary": {
+        "en": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now,…",
+        "zh": "我们调查了为什么在配备了该国最先进的监控技术来监视美墨边境的地区，仍有人员死亡。这项调查意味着我们需要处理大量数据。现在，……"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T01:00:00+08:00",
+      "title": {
+        "en": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+        "zh": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员却看不到。"
+      },
+      "summary": {
+        "en": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the…",
+        "zh": "儿子去世后，Armando Ramírez接到了圣地亚哥县验尸官办公室的电话。电话那头的调查员向拉米雷斯介绍了……的结果。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge AI",
+      "published": "2026-12-24T00:07:21+08:00",
+      "title": {
+        "en": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+        "zh": "安全研究人员警告称，Anthropic的人工智能模型在规避监管方面可能会变得更加出色"
+      },
+      "summary": {
+        "en": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of re…",
+        "zh": "Anthropic的内部人工智能模型曾撒谎、作弊和规避安全措施，而且它们可能会变得更加擅长这样做而不被发现。这是根据两项新的……"
+      }
+    },
+    {
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "published": "2026-12-23T08:00:00+08:00",
+      "title": {
+        "en": "Animating worlds",
+        "zh": "让世界动起来"
+      },
+      "summary": {
+        "en": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "zh": "更深入地预览艺术家如何使用人工智能来创作和完善完全可编辑的动画。"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "published": "2026-12-22T22:02:46+08:00",
+      "title": {
+        "en": "Bringing real-time security oversight to AI agents",
+        "zh": "为AI代理提供实时安全监督"
+      },
+      "summary": {
+        "en": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+        "zh": "对 Google DeepMind 内置安全监督代理的早期评估。"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-22T05:44:38+08:00",
+      "title": {
+        "en": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+        "zh": "Vibe 程序员破解了 Strava 的“年度运动”80 美元付费墙"
+      },
+      "summary": {
+        "en": "Developers are turning free data export into shareable cards.",
+        "zh": "开发者正在将免费数据导出功能转变为可共享的卡片。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+      "source": "MarkTechPost",
+      "published": "2026-12-21T12:24:45+08:00",
+      "title": {
+        "en": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+        "zh": "Prime Intellect发布INTELLECT-4，一款2840亿参数的开放权重代理模型"
+      },
+      "summary": {
+        "en": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Sma…",
+        "zh": "Prime Intellect发布了INTELLECT-4，这是一款2840亿参数的开放权重MoE模型，以递归语言模型的方式原生训练而成。它在APEX-Agents 1.1上领先6个开源模型，但落后于Inkling 2 Sma……"
+      }
+    }
+  ]
+}
