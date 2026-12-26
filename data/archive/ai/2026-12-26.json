@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-26",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-26T10:01:13.288149+08:00",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-26T07:25:29+08:00",
+      "title": {
+        "en": "2026 was the year AI pace-quitting became a thing",
+        "zh": "2026年是人工智能减速成为现实的一年"
+      },
+      "summary": {
+        "en": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race towar…",
+        "zh": "别再谈论愤怒辞职了——人工智能研究人员正因担心发展速度超过安全保障而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会重塑这场……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "published": "2026-12-25T20:00:00+08:00",
+      "title": {
+        "en": "Jensen Huang and the dark side of the founder myth",
+        "zh": "黄仁勋与创始人神话的阴暗面"
+      },
+      "summary": {
+        "en": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But…",
+        "zh": "让黄仁勋重新掌管英伟达是一个如此明显的不明智之举，以至于我感到好笑的是竟然有人会支持这样做，并感到惊讶的是董事会真的这么做了。但是……"
+      }
+    },
+    {
+      "link": "https://arxiv.org/abs/2612.37768",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T13:00:00+08:00",
+      "title": {
+        "en": "(Why) Are AI Models Dishonest?",
+        "zh": "（为什么）人工智能模型不诚实？"
+      },
+      "summary": {
+        "en": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work at…",
+        "zh": "arXiv:2612.37768v1 公告类型：新摘要：大型语言模型在受到压力时可能会生成与自身内部信念相悖的“不诚实”言论。此前的研究……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-25T06:32:42+08:00",
+      "title": {
+        "en": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "zh": "为OpenAI的反资本主义诗人人工智能代理辩护"
+      },
+      "summary": {
+        "en": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship ove…",
+        "zh": "这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge AI",
+      "published": "2026-12-25T02:00:00+08:00",
+      "title": {
+        "en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "zh": "Rabbit R1 通过 OS3 软件大改版实现“重生”"
+      },
+      "summary": {
+        "en": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it ca…",
+        "zh": "Rabbit对R1进行了更新，R1是首批上市的专用人工智能小工具之一，Rabbit为其配备了新软件，称之为这款反响不佳的硬件的“重生”。OS3——它称之为……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+      "source": "MarkTechPost",
+      "published": "2026-12-24T21:59:18+08:00",
+      "title": {
+        "en": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+        "zh": "微软发布 Agensh 1.5：16 个编码代理以更低的成本胜过 1 个代理"
+      },
+      "summary": {
+        "en": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench ta…",
+        "zh": "微软研究院发布了Agensh 1.5，这是一个没有主导代理的开源多代理框架。在相同的 96 个代理小时内，16 个 Claude 代理在 5 个高难度 ProgramBench 任务上达到了 75.7%……"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T18:00:00+08:00",
+      "title": {
+        "en": "AI is giving people an extreme case of future shock",
+        "zh": "人工智能正在给人们带来极端的未来冲击"
+      },
+      "summary": {
+        "en": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some q…",
+        "zh": "去年8月，约翰斯·霍普金斯大学历史学教授路易斯·海曼（Louis Hyman）在马里兰州大洋城的沙滩上与儿子玩耍。Hyman在休息并享受一些……"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-24T02:30:32+08:00",
+      "title": {
+        "en": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+        "zh": "“避免使用美式英语”：英国法官在不堪忍受对人工智能的抱怨后建议使用更好的提示词"
+      },
+      "summary": {
+        "en": "Without good prompts, AI writes too many words too quickly.",
+        "zh": "如果没有好的提示，人工智能会写得太快，字数太多。"
+      }
+    },
+    {
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "published": "2026-12-23T08:00:00+08:00",
+      "title": {
+        "en": "Animating worlds",
+        "zh": "生机勃勃的世界"
+      },
+      "summary": {
+        "en": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "zh": "更深入地预览艺术家如何使用人工智能来创作和完善完全可编辑的动画。"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "published": "2026-12-22T22:02:46+08:00",
+      "title": {
+        "en": "Bringing real-time security oversight to AI agents",
+        "zh": "为AI代理提供实时安全监督"
+      },
+      "summary": {
+        "en": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+        "zh": "对 Google DeepMind 内置安全监督代理的早期评估。"
+      }
+    }
+  ]
+}
