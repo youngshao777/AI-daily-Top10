@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-27",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-27T09:10:18.127854+08:00",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-27T05:30:32+08:00",
+      "title": {
+        "en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "zh": "据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持"
+      },
+      "summary": {
+        "en": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five wo…",
+        "zh": "据报道，早在今年秋天发生导致币安暂停提款数日的63亿美元黑客攻击事件之前，朝鲜黑客就已经入侵了至少五家……的计算机。"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-27T02:25:12+08:00",
+      "title": {
+        "en": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "zh": "研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议"
+      },
+      "summary": {
+        "en": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "zh": "一项新研究表明，虽然人工智能聊天机器人可以在首次被问及时提供可靠的医疗建议，但它们往往会在用户提出异议时放弃这些建议。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+      "source": "MarkTechPost",
+      "published": "2026-12-26T19:16:24+08:00",
+      "title": {
+        "en": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+        "zh": "从决策模型到世界模型：2026年20大人工智能技术"
+      },
+      "summary": {
+        "en": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. T…",
+        "zh": "一本关于20项定义2026年的人工智能技术的实地指南，内容涵盖从决策模型到强化学习环境。每个章节都介绍了其工作原理、最佳模型和工具，以及存在的问题。T…"
+      }
+    },
+    {
+      "link": "https://arxiv.org/abs/2612.39780",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-26T13:00:00+08:00",
+      "title": {
+        "en": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+        "zh": "语言模型代理可以从 DNA 和蛋白质模型的权重中推断出什么"
+      },
+      "summary": {
+        "en": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological…",
+        "zh": "arXiv:2612.39780v1 公告类型：新摘要：近期研究报告指出，语言模型代理可以直接从神经网络的权重推断其属性。对于生物……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "published": "2026-12-25T20:00:00+08:00",
+      "title": {
+        "en": "Jensen Huang and the dark side of the founder myth",
+        "zh": "黄仁勋与创始人神话的阴暗面"
+      },
+      "summary": {
+        "en": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But…",
+        "zh": "让黄仁勋重新掌管英伟达是一个如此明显的不明智之举，以至于我感到很诧异，居然有人会支持这样做，而且董事会居然真的这么做了。但是……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+      "source": "MarkTechPost",
+      "published": "2026-12-24T21:59:18+08:00",
+      "title": {
+        "en": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+        "zh": "微软发布 Agensh 1.5：16 个编码代理以更低的成本胜过 1 个代理"
+      },
+      "summary": {
+        "en": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench ta…",
+        "zh": "微软研究院发布了Agensh 1.5，这是一个没有主导代理的开源多代理框架。在同样的96个代理小时内，16个Claude代理在5个高难度ProgramBench任务上达到了75.7%……"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T18:00:00+08:00",
+      "title": {
+        "en": "AI is giving people an extreme case of future shock",
+        "zh": "人工智能正在给人们带来极端的未来冲击"
+      },
+      "summary": {
+        "en": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some q…",
+        "zh": "去年8月，约翰斯·霍普金斯大学历史学教授路易斯·海曼（Louis Hyman）在马里兰州大洋城的沙滩上与儿子玩耍。Hyman在休息并享受一些……"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-24T02:30:32+08:00",
+      "title": {
+        "en": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+        "zh": "“避免使用美国式英语”：英国法官不堪忍受对人工智能的抱怨，建议使用更好的提示词"
+      },
+      "summary": {
+        "en": "Without good prompts, AI writes too many words too quickly.",
+        "zh": "如果没有好的提示，人工智能会写得太快，字数太多。"
+      }
+    },
+    {
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "published": "2026-12-23T08:00:00+08:00",
+      "title": {
+        "en": "Animating worlds",
+        "zh": "生机勃勃的世界"
+      },
+      "summary": {
+        "en": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "zh": "更深入地预览艺术家如何使用人工智能来创作和完善完全可编辑的动画。"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "published": "2026-12-22T22:02:46+08:00",
+      "title": {
+        "en": "Bringing real-time security oversight to AI agents",
+        "zh": "为AI代理提供实时安全监督"
+      },
+      "summary": {
+        "en": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+        "zh": "对 Google DeepMind 内置安全监督代理的早期评估。"
+      }
+    }
+  ]
+}
