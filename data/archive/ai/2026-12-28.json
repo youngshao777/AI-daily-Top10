@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-28",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-28T09:56:25.310227+08:00",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-28T06:15:00+08:00",
+      "title": {
+        "en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "zh": "特朗普警告共和党人，芯片出口法案将使对台湾的攻击“不可避免”"
+      },
+      "summary": {
+        "en": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+        "zh": "据报道，代表唐纳德·特朗普总统发出的消息警告国会共和党人，新的芯片出口管制“最终可能真的引发第三次世界大战”。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+      "source": "MarkTechPost",
+      "published": "2026-12-28T05:30:22+08:00",
+      "title": {
+        "en": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+        "zh": "从全双工模型到语音计算机应用：2026年12大语音人工智能技术"
+      },
+      "summary": {
+        "en": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. T…",
+        "zh": "这是一本实地指南，介绍了定义2026年的12项语音人工智能技术，内容涵盖全双工模型到深度伪造检测。每个章节都介绍了其工作原理、最佳工具以及存在的问题。T…"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-28T03:32:22+08:00",
+      "title": {
+        "en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "zh": "谷歌表示，它正在添加防护措施，以防止Gemini削弱加密技术"
+      },
+      "summary": {
+        "en": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "zh": "对于科技公司来说，以安全为名限制人工智能模型的能力可能是一个艰难的决定。"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "published": "2026-12-27T22:50:31+08:00",
+      "title": {
+        "en": "Dedicated cryptanalysis safeguards for Gemini",
+        "zh": "针对Gemini的专用密码分析防护措施"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+      "source": "MarkTechPost",
+      "published": "2026-12-27T18:47:20+08:00",
+      "title": {
+        "en": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+        "zh": "认识超智能 1：一个 7290 万参数的推理模型"
+      },
+      "summary": {
+        "en": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the num…",
+        "zh": "CyberTofue发布了Superintelligence 1，这是一个在200亿个token上进行预训练的7290万参数推理模型。版本1.1.0在GSM8K上的表现为18.95%，在SciQ上的表现为79.40%。我们检查了……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "published": "2026-12-25T20:00:00+08:00",
+      "title": {
+        "en": "Jensen Huang and the dark side of the founder myth",
+        "zh": "黄仁勋与创始人神话的阴暗面"
+      },
+      "summary": {
+        "en": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But…",
+        "zh": "让黄仁勋重新掌管英伟达是一个如此明显的不明智之举，以至于我感到很诧异竟然有人会支持这个主意，也很惊讶董事会居然真的这么做了。但是……"
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T18:00:00+08:00",
+      "title": {
+        "en": "AI is giving people an extreme case of future shock",
+        "zh": "人工智能正在给人们带来极端的未来冲击"
+      },
+      "summary": {
+        "en": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some q…",
+        "zh": "去年8月，约翰斯·霍普金斯大学历史学教授路易斯·海曼（Louis Hyman）在马里兰州大洋城的沙滩上与儿子玩耍。Hyman在休息并享受一些……"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-24T02:30:32+08:00",
+      "title": {
+        "en": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+        "zh": "“避免使用美国式英语”：英国法官不堪忍受人工智能的错误，建议使用更好的提示词"
+      },
+      "summary": {
+        "en": "Without good prompts, AI writes too many words too quickly.",
+        "zh": "如果没有好的提示，人工智能会写得太快，字数过多。"
+      }
+    },
+    {
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "published": "2026-12-23T08:00:00+08:00",
+      "title": {
+        "en": "Animating worlds",
+        "zh": "让世界动起来"
+      },
+      "summary": {
+        "en": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "zh": "更深入地预览艺术家如何使用人工智能来创作和完善可完全编辑的动画。"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "published": "2026-12-22T22:02:46+08:00",
+      "title": {
+        "en": "Bringing real-time security oversight to AI agents",
+        "zh": "为AI代理提供实时安全监督"
+      },
+      "summary": {
+        "en": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+        "zh": "对 Google DeepMind 内置安全监督代理的早期评估。"
+      }
+    }
+  ]
+}
