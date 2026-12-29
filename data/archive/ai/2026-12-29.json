@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-29",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-29T12:07:14.299994+08:00",
+  "items": [
+    {
+      "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+      "source": "MarkTechPost",
+      "published": "2026-12-29T11:48:13+08:00",
+      "title": {
+        "en": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+        "zh": "Google DeepMind 为 Gemini Carbon 和 Neon 添加了密码分析防护措施"
+      },
+      "summary": {
+        "en": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and…",
+        "zh": "Google DeepMind 正在 Carbon 和 Neon 上推出 Gemini 密码分析防护措施，以阻止其协助破解广泛使用的加密技术。后量子迁移、安全审查以及……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-29T06:30:28+08:00",
+      "title": {
+        "en": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "zh": "2027年，人工智能可能为员工带来的“礼物”是更多需要修补的安全漏洞"
+      },
+      "summary": {
+        "en": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber thr…",
+        "zh": "人工智能尚未带来就业灾难，但它正在挤压初级程序员的生存空间，同时创造了建筑工作，并可能增加对网络威胁防御人才的需求……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+      "source": "MarkTechPost",
+      "published": "2026-12-29T05:47:17+08:00",
+      "title": {
+        "en": "What Is a Token Factory? How It Works, Costs and Limits",
+        "zh": "什么是代币工厂？运作方式、成本和限制"
+      },
+      "summary": {
+        "en": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This g…",
+        "zh": "代币工厂是一种计算基础设施，能够将算力和提示大规模转化为AI代币。该名称涵盖数据中心、托管API和面向GPU运营商的软件。这个g……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-29T05:27:00+08:00",
+      "title": {
+        "en": "Can a word-guessing game keep AI under control?",
+        "zh": "猜词游戏能否让人工智能保持在可控范围内？"
+      },
+      "summary": {
+        "en": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "zh": "困惑度提供了一种准确衡量前沿人工智能模型能力的方法，但这并不像听起来那么简单。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge AI",
+      "published": "2026-12-28T23:13:10+08:00",
+      "title": {
+        "en": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "zh": "特朗普拒绝签署更严厉的人工智能出口管制法案，但将让其成为法律"
+      },
+      "summary": {
+        "en": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a T…",
+        "zh": "据CNBC早些时候报道，唐纳德·特朗普总统表示，他不会签署一项限制中国获得先进人工智能芯片的出口管制法案，但将允许该法案成为法律。在……"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-28T21:00:38+08:00",
+      "title": {
+        "en": "2026 was the year that AI changed security forever",
+        "zh": "2026 年是人工智能永远改变安全格局的一年"
+      },
+      "summary": {
+        "en": "The good, the bad, and the hype of AI's role in today's security regimens.",
+        "zh": "人工智能在当今安全体系中作用的利弊与炒作。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge AI",
+      "published": "2026-12-28T21:00:00+08:00",
+      "title": {
+        "en": "I’m ready to hand my inbox over to AI",
+        "zh": "我已准备好将收件箱交给人工智能处理"
+      },
+      "summary": {
+        "en": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed r…",
+        "zh": "我再也不想直接查看我的电子邮件收件箱了。我删掉电子邮件，结果第二天它们又回来了。我取消订阅了一个列表，然后不知怎么的，我又被订阅了……"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "published": "2026-12-27T22:50:31+08:00",
+      "title": {
+        "en": "Dedicated cryptanalysis safeguards for Gemini",
+        "zh": "针对Gemini的专用密码分析防护措施"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T18:00:00+08:00",
+      "title": {
+        "en": "AI is giving people an extreme case of future shock",
+        "zh": "人工智能正在给人们带来极端的未来冲击"
+      },
+      "summary": {
+        "en": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some q…",
+        "zh": "去年8月，约翰斯·霍普金斯大学历史学教授路易斯·海曼（Louis Hyman）在马里兰州大洋城的沙滩上与儿子玩耍。Hyman在休息并享受一些……"
+      }
+    },
+    {
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "published": "2026-12-23T08:00:00+08:00",
+      "title": {
+        "en": "Animating worlds",
+        "zh": "让世界动起来"
+      },
+      "summary": {
+        "en": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "zh": "更深入地预览艺术家如何使用人工智能来创作和完善完全可编辑的动画。"
+      }
+    }
+  ]
+}
