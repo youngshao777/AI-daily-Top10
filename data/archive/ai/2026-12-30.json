@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-30",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-30T10:25:55.062214+08:00",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-30T08:02:26+08:00",
+      "title": {
+        "en": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "zh": "Meta一直在宣扬一个关于人工智能的美好故事，但私下里，其首席人工智能官却描绘了一幅截然不同的图景。"
+      },
+      "summary": {
+        "en": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "zh": "如果您还认为有什么东西是私密的，不妨问问亚历山大·王（Alexandr Wang）他今天过得怎么样。"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-30T07:23:56+08:00",
+      "title": {
+        "en": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "zh": "我们挖掘、我们追问、我们发布：我们最喜爱的2026年独家新闻"
+      },
+      "summary": {
+        "en": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "zh": "以下是我们最喜爱的一些文章，涉及网络安全与防御、人工智能、电动汽车和自动驾驶汽车、风险投资以及气候科技。"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge AI",
+      "published": "2026-12-30T06:44:41+08:00",
+      "title": {
+        "en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "zh": "Meta 的人工智能主管称人类“愚蠢”，并预测未来将出现一个人类不再工作的后人工智能社会"
+      },
+      "summary": {
+        "en": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun…",
+        "zh": "Meta 29 岁的人工智能主管 Alexandr Wang 今年在一次私人活动上对一群初创企业创始人表示，他的公司和其他公司正在开发的人工智能“显然”将超越……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+      "source": "MarkTechPost",
+      "published": "2026-12-30T06:26:25+08:00",
+      "title": {
+        "en": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+        "zh": "Telegram发布34 MB语音识别模型TinyASR"
+      },
+      "summary": {
+        "en": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in Eng…",
+        "zh": "Telegram已将其设备端语音识别库TinyASR从GPL-3.0改为Apache 2.0。它以30至38 MiB的软件包形式覆盖75种语言，但Apple Speech在英语方面仍处于领先地位……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge AI",
+      "published": "2026-12-29T21:57:14+08:00",
+      "title": {
+        "en": "PlayStation has been training AI on your personal data for months",
+        "zh": "PlayStation 已经使用您的个人数据训练人工智能数月之久"
+      },
+      "summary": {
+        "en": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change on…",
+        "zh": "尽管索尼已于……通知用户有关变更，但该公司可能在过去几个月里一直在使用从PlayStation账户自动收集的个人数据来训练其人工智能系统。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+      "source": "MarkTechPost",
+      "published": "2026-12-29T11:48:13+08:00",
+      "title": {
+        "en": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+        "zh": "Google DeepMind 为 Gemini Carbon 和 Neon 添加了密码分析防护措施"
+      },
+      "summary": {
+        "en": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and…",
+        "zh": "Google DeepMind 正在 Carbon 和 Neon 上推出 Gemini 密码分析防护措施，以阻止其协助破解广泛使用的加密技术。后量子迁移、安全审查以及……"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-28T21:00:38+08:00",
+      "title": {
+        "en": "2026 was the year that AI changed security forever",
+        "zh": "2026 年是人工智能永远改变安全格局的一年"
+      },
+      "summary": {
+        "en": "The good, the bad, and the hype of AI's role in today's security regimens.",
+        "zh": "人工智能在当今安全体系中作用的利弊与炒作。"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "published": "2026-12-27T22:50:31+08:00",
+      "title": {
+        "en": "Dedicated cryptanalysis safeguards for Gemini",
+        "zh": "针对Gemini的专用密码分析防护措施"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T18:00:00+08:00",
+      "title": {
+        "en": "AI is giving people an extreme case of future shock",
+        "zh": "人工智能正在给人们带来极端的未来冲击"
+      },
+      "summary": {
+        "en": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some q…",
+        "zh": "去年8月，约翰斯·霍普金斯大学历史学教授路易斯·海曼（Louis Hyman）在马里兰州大洋城的沙滩上与儿子玩耍。Hyman在休息并享受一些……"
+      }
+    },
+    {
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "published": "2026-12-23T08:00:00+08:00",
+      "title": {
+        "en": "Animating worlds",
+        "zh": "让世界动起来"
+      },
+      "summary": {
+        "en": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "zh": "更深入地预览艺术家如何使用人工智能来创作和完善完全可编辑的动画。"
+      }
+    }
+  ]
+}
