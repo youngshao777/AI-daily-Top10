@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-31",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2026-12-31T10:09:06.387091+08:00",
+  "items": [
+    {
+      "link": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+      "source": "MarkTechPost",
+      "published": "2026-12-31T06:40:23+08:00",
+      "title": {
+        "en": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+        "zh": "15 Best Agent Harnesses Compared: Same Model, Different Bill"
+      },
+      "summary": {
+        "en": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Code…",
+        "zh": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Code…"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+      "source": "MarkTechPost",
+      "published": "2026-12-31T02:15:29+08:00",
+      "title": {
+        "en": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+        "zh": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents"
+      },
+      "summary": {
+        "en": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests a…",
+        "zh": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests a…"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-30T23:27:00+08:00",
+      "title": {
+        "en": "How to get the AI pop-ups in your Google Docs to go away",
+        "zh": "How to get the AI pop-ups in your Google Docs to go away"
+      },
+      "summary": {
+        "en": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "zh": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+      }
+    },
+    {
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "published": "2026-12-30T22:28:47+08:00",
+      "title": {
+        "en": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "zh": "Google’s Gemini AI code breach is being investigated by the FBI"
+      },
+      "summary": {
+        "en": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with t…",
+        "zh": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with t…"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "published": "2026-12-30T21:00:00+08:00",
+      "title": {
+        "en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "zh": "Nvidia funded an explosion of AI companies — now it might leave them hanging"
+      },
+      "summary": {
+        "en": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a…",
+        "zh": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a…"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-30T08:02:26+08:00",
+      "title": {
+        "en": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "zh": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+      },
+      "summary": {
+        "en": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "zh": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+      }
+    },
+    {
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-28T21:00:38+08:00",
+      "title": {
+        "en": "2026 was the year that AI changed security forever",
+        "zh": "2026 was the year that AI changed security forever"
+      },
+      "summary": {
+        "en": "The good, the bad, and the hype of AI's role in today's security regimens.",
+        "zh": "The good, the bad, and the hype of AI's role in today's security regimens."
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "published": "2026-12-27T22:50:31+08:00",
+      "title": {
+        "en": "Dedicated cryptanalysis safeguards for Gemini",
+        "zh": "Dedicated cryptanalysis safeguards for Gemini"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T18:00:00+08:00",
+      "title": {
+        "en": "AI is giving people an extreme case of future shock",
+        "zh": "AI is giving people an extreme case of future shock"
+      },
+      "summary": {
+        "en": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some q…",
+        "zh": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some q…"
+      }
+    },
+    {
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "published": "2026-12-23T08:00:00+08:00",
+      "title": {
+        "en": "Animating worlds",
+        "zh": "Animating worlds"
+      },
+      "summary": {
+        "en": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "zh": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+      }
+    }
+  ]
+}
