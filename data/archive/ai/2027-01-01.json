@@ -1,0 +1,141 @@
+{
+  "date": "2027-01-01",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2027-01-01T10:26:48.950282+08:00",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "published": "2027-01-01T03:27:58+08:00",
+      "title": {
+        "en": "AI is coming up with math that even experts find strange",
+        "zh": "人工智能正在提出连专家都觉得奇怪的数学方法"
+      },
+      "summary": {
+        "en": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "zh": "人工智能现在可能正在产生自己的想法，包括一种奇怪的新型数学。"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "published": "2027-01-01T02:30:00+08:00",
+      "title": {
+        "en": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "zh": "人工智能的坟场：一个不断更新的失败项目和初创公司名单"
+      },
+      "summary": {
+        "en": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "zh": "从苹果公司一再推迟的Siri人工智能，到OpenAI混乱的“超级应用”发布，本文将盘点那些夭折或未达预期的AI项目。"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+      "source": "MarkTechPost",
+      "published": "2027-01-01T01:58:14+08:00",
+      "title": {
+        "en": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+        "zh": "卡内基梅隆大学的潜在空间编程将 MiniMax-H3 在 Physics-IQ 上的得分提升至 64.9%"
+      },
+      "summary": {
+        "en": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising…",
+        "zh": "卡内基梅隆大学的研究人员推出了“潜在空间编程”，这是一种无需训练的方法，其中大型语言模型（LLM）编辑冻结生成模型的潜在变量。作者报告称，MiniMax-H3 正在崛起……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge AI",
+      "published": "2026-12-31T20:00:00+08:00",
+      "title": {
+        "en": "2026’s biggest power play",
+        "zh": "2026 年最大的权力角逐"
+      },
+      "summary": {
+        "en": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local u…",
+        "zh": "年初，Meta位于路易斯安那州乡村地区的新人工智能数据中心预计每年耗电量将是新奥尔良市用电量的三倍。当地……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+      "source": "MarkTechPost",
+      "published": "2026-12-31T18:33:17+08:00",
+      "title": {
+        "en": "AI in 2027: What to Expect, and How We Got Here From 2020",
+        "zh": "2027年的人工智能：展望未来，回顾从2020年至今的发展历程"
+      },
+      "summary": {
+        "en": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Go…",
+        "zh": "预计到 2027 年，AI 代理的工作时间将更长，在同等质量下成本更低，但需要更多的检查。本指南介绍了人工智能从2020年至2026年的发展历程。它介绍了 OpenAI、Go……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "published": "2026-12-30T22:28:47+08:00",
+      "title": {
+        "en": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "zh": "美国联邦调查局正在调查谷歌Gemini人工智能代码泄露事件"
+      },
+      "summary": {
+        "en": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with t…",
+        "zh": "据报道，联邦调查局正在调查针对谷歌的网络攻击，该攻击使黑客能够窃取两款近期发布的Gemini AI模型的代码。据“一位熟悉此事的人士”透露……"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-28T21:00:38+08:00",
+      "title": {
+        "en": "2026 was the year that AI changed security forever",
+        "zh": "2026 年是人工智能永远改变安全的一年"
+      },
+      "summary": {
+        "en": "The good, the bad, and the hype of AI's role in today's security regimens.",
+        "zh": "人工智能在当今安全体系中作用的利弊与炒作。"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "published": "2026-12-27T22:50:31+08:00",
+      "title": {
+        "en": "Dedicated cryptanalysis safeguards for Gemini",
+        "zh": "针对Gemini的专用密码分析防护措施"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T18:00:00+08:00",
+      "title": {
+        "en": "AI is giving people an extreme case of future shock",
+        "zh": "人工智能正在给人们带来极端的未来冲击"
+      },
+      "summary": {
+        "en": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some q…",
+        "zh": "去年8月，约翰斯·霍普金斯大学历史学教授路易斯·海曼（Louis Hyman）在马里兰州大洋城的沙滩上与儿子玩耍。Hyman在休息并享受一些……"
+      }
+    },
+    {
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "published": "2026-12-23T08:00:00+08:00",
+      "title": {
+        "en": "Animating worlds",
+        "zh": "让世界动起来"
+      },
+      "summary": {
+        "en": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "zh": "更深入地预览艺术家如何使用人工智能来创作和完善完全可编辑的动画。"
+      }
+    }
+  ]
+}
