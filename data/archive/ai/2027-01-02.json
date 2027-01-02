@@ -1,0 +1,141 @@
+{
+  "date": "2027-01-02",
+  "category": "ai",
+  "categoryName": {
+    "zh": "AI",
+    "en": "AI"
+  },
+  "generatedAt": "2027-01-02T10:25:03.400507+08:00",
+  "items": [
+    {
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "published": "2027-01-02T05:08:31+08:00",
+      "title": {
+        "en": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "zh": "Plaud 表示，黑客可能已访问了您的私人录音和对话"
+      },
+      "summary": {
+        "en": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plau…",
+        "zh": "是否有人曾使用 Plaud AI 录音笔录下过您的声音？黑客现在可能已经掌握了您所说内容的完整录音、转录和/或AI摘要。Plaud……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "published": "2027-01-02T02:00:00+08:00",
+      "title": {
+        "en": "How to regain control of your feed if you’re sticking with social media",
+        "zh": "如果您坚持使用社交媒体，如何重新掌控您的信息流"
+      },
+      "summary": {
+        "en": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and…",
+        "zh": "戒掉社交媒体说起来容易，做起来难。但是，如果您厌倦了信息流，但又不想完全放弃社交媒体，您可以采取一些措施来重塑信息流，并……"
+      }
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "published": "2027-01-02T00:56:47+08:00",
+      "title": {
+        "en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "zh": "Anthropic 表示“无意中”将聊天和位置数据发送给了第三方"
+      },
+      "summary": {
+        "en": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday,…",
+        "zh": "Anthropic表示，其“无意中”将Claude聊天标题和位置数据发送给第三方欺诈防范平台Sift，时间长达两年多。在周五的最新消息中，……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+      "source": "MarkTechPost",
+      "published": "2027-01-01T21:30:39+08:00",
+      "title": {
+        "en": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+        "zh": "Sabi推出Nimbus-1，一款输入电容为0.5 pF的非接触式脑电图芯片"
+      },
+      "summary": {
+        "en": "Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel. Its 0.5 pF input capacitance is 40x lower than TI's ADS1299, but the company…",
+        "zh": "Sabi 详细介绍了 Nimbus-1，这是一款非接触式脑电图芯片，无需导电膏即可通过头发读取脑电信号。其 0.5 pF 的输入电容比 TI 的 ADS1299 低 40 倍，但该公司……"
+      }
+    },
+    {
+      "link": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+      "source": "MarkTechPost",
+      "published": "2027-01-01T20:28:34+08:00",
+      "title": {
+        "en": "What Is a Distillation Attack? How It Works and Defenses",
+        "zh": "什么是提炼攻击？其运作方式和防御措施"
+      },
+      "summary": {
+        "en": "A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This…",
+        "zh": "蒸馏攻击是指未经许可复制人工智能模型的能力。有人向模型发送大量提示，保存答案，并用这些答案训练一个竞争对手模型。这……"
+      }
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "published": "2027-01-01T03:27:58+08:00",
+      "title": {
+        "en": "AI is coming up with math that even experts find strange",
+        "zh": "人工智能正在提出连专家都觉得奇怪的数学方法"
+      },
+      "summary": {
+        "en": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "zh": "人工智能现在可能正在产生自己的想法，包括一种奇怪的新型数学。"
+      }
+    },
+    {
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica AI",
+      "published": "2026-12-28T21:00:38+08:00",
+      "title": {
+        "en": "2026 was the year that AI changed security forever",
+        "zh": "2026 年是人工智能永远改变安全格局的一年"
+      },
+      "summary": {
+        "en": "The good, the bad, and the hype of AI's role in today's security regimens.",
+        "zh": "人工智能在当今安全体系中的作用：利弊与炒作。"
+      }
+    },
+    {
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "published": "2026-12-27T22:50:31+08:00",
+      "title": {
+        "en": "Dedicated cryptanalysis safeguards for Gemini",
+        "zh": "针对 Gemini 的专用密码分析防护措施"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      }
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T18:00:00+08:00",
+      "title": {
+        "en": "AI is giving people an extreme case of future shock",
+        "zh": "人工智能正在给人们带来极端的未来冲击"
+      },
+      "summary": {
+        "en": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some q…",
+        "zh": "去年8月，约翰斯·霍普金斯大学历史学教授路易斯·海曼（Louis Hyman）在马里兰州大洋城的沙滩上与儿子玩耍。Hyman在休息并享受一些……"
+      }
+    },
+    {
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "published": "2026-12-23T08:00:00+08:00",
+      "title": {
+        "en": "Animating worlds",
+        "zh": "让世界动起来"
+      },
+      "summary": {
+        "en": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "zh": "更深入地预览艺术家如何使用人工智能来创作和完善完全可编辑的动画。"
+      }
+    }
+  ]
+}
